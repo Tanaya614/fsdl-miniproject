@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — RogCheck</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital@1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-icon">🩺</span> Rog<span class="brand-accent">Check</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="checker.html">Check Symptoms</a></li>
+        <li class="nav-item"><a class="nav-link" href="diseases.html">Common Diseases</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+      </ul>
+      <a href="checker.html" class="btn btn-primary ms-3 btn-check-now">Check Now →</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-2">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb custom-breadcrumb">
+      <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+      <li class="breadcrumb-item active">About</li>
+    </ol>
+  </nav>
+</div>
+
+<section style="padding:3rem 0;">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8">
+        <span class="section-tag">About RogCheck</span>
+        <h1 class="section-title mt-2">Built for the Indian<br/>household. Not WebMD.</h1>
+        <p class="about-lead">
+          Most Indians either panic-Google symptoms and self-diagnose cancer,
+          or completely ignore serious warning signs for weeks. Both are dangerous.
+          RogCheck is a middle ground — a calm, honest, India-specific triage tool
+          that tells you what to actually do.
+        </p>
+
+        <div class="mb-4">
+          <h2 style="font-size:1.2rem;font-weight:700;margin-bottom:0.7rem;">Why we built this</h2>
+          <p style="color:#6b8a84;line-height:1.8;font-size:0.95rem;">
+            Symptom checkers built for Western audiences miss crucial Indian context.
+            They don't know about dengue patterns in monsoon season, the prevalence of
+            vitamin D deficiency despite living in a sunny country, or how typhoid spreads
+            through contaminated street food. We built RogCheck specifically for India —
+            Indian diseases, Indian context, Indian emergency numbers.
+          </p>
+        </div>
+
+        <div class="mb-4">
+          <h2 style="font-size:1.2rem;font-weight:700;margin-bottom:0.7rem;">What we do — and don't do</h2>
+          <p style="color:#6b8a84;line-height:1.8;font-size:0.95rem;">
+            RogCheck triages. It does <strong>not</strong> diagnose. There is a massive,
+            important difference. A triage tool tells you urgency — go now, watch for
+            2 days, or rest at home. A diagnostic tool identifies exactly what disease
+            you have. Only a qualified doctor with test results can do that. We never
+            pretend otherwise.
+          </p>
+        </div>
+
+        <!-- HTML5 details/summary element -->
+        <div class="mb-4">
+          <h2 style="font-size:1.2rem;font-weight:700;margin-bottom:1rem;">FAQ</h2>
+
+          <details style="border:1px solid #d4ede9;border-radius:10px;padding:1rem;margin-bottom:0.7rem;">
+            <summary style="font-weight:600;cursor:pointer;font-size:0.95rem;">Is RogCheck free to use?</summary>
+            <p style="margin-top:0.7rem;color:#6b8a84;font-size:0.88rem;line-height:1.6;">
+              Yes. Completely free, always. No login, no payment, no hidden fees.
+            </p>
+          </details>
+
+          <details style="border:1px solid #d4ede9;border-radius:10px;padding:1rem;margin-bottom:0.7rem;">
+            <summary style="font-weight:600;cursor:pointer;font-size:0.95rem;">Can I use this for my child?</summary>
+            <p style="margin-top:0.7rem;color:#6b8a84;font-size:0.88rem;line-height:1.6;">
+              You can enter the child's age and symptoms, but for children under 5, always consult a paediatrician — don't rely on any triage tool for young children.
+            </p>
+          </details>
+
+          <details style="border:1px solid #d4ede9;border-radius:10px;padding:1rem;margin-bottom:0.7rem;">
+            <summary style="font-weight:600;cursor:pointer;font-size:0.95rem;">How accurate is the symptom checker?</summary>
+            <p style="margin-top:0.7rem;color:#6b8a84;font-size:0.88rem;line-height:1.6;">
+              It's a triage aid based on symptom severity patterns, not a clinical tool. It errs on the side of caution — when in doubt, we'll suggest seeing a doctor rather than under-react.
+            </p>
+          </details>
+
+          <details style="border:1px solid #d4ede9;border-radius:10px;padding:1rem;margin-bottom:0.7rem;">
+            <summary style="font-weight:600;cursor:pointer;font-size:0.95rem;">Do you store my health data?</summary>
+            <p style="margin-top:0.7rem;color:#6b8a84;font-size:0.88rem;line-height:1.6;">
+              No. Everything runs in your browser. We don't collect, store, or transmit any of your symptom data. No accounts, no data storage.
+            </p>
+          </details>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="checker-card">
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:1.5rem;">Our Principles</h3>
+
+          <div class="principle-card mb-3">
+            <div style="font-size:1.5rem;">🚫</div>
+            <h4>Never diagnose</h4>
+            <p>We triage urgency. We never tell you what disease you have. That's a doctor's job.</p>
+          </div>
+
+          <div class="principle-card mb-3">
+            <div style="font-size:1.5rem;">🇮🇳</div>
+            <h4>India-first data</h4>
+            <p>Our disease library and context is built specifically for Indian health conditions.</p>
+          </div>
+
+          <div class="principle-card mb-3">
+            <div style="font-size:1.5rem;">🔒</div>
+            <h4>Zero data stored</h4>
+            <p>Everything runs in your browser. We store nothing. No tracking.</p>
+          </div>
+
+          <div class="principle-card">
+            <div style="font-size:1.5rem;">⚖️</div>
+            <h4>Err on caution</h4>
+            <p>When borderline, we recommend seeing a doctor. Your safety beats convenience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Form — HTML5 Form with JS Validation -->
+<section style="padding:3rem 0 5rem;background:#f0faf8;border-top:1px solid #d4ede9;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <div class="section-header text-center mb-4">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="text-muted mt-2">Feedback, suggestions, or found an error? Tell us.</p>
+        </div>
+
+        <!-- HTML5 Form with all form elements -->
+        <form id="contact-form" novalidate>
+          <div class="mb-3">
+            <label for="contact-name">Your Name</label>
+            <input type="text" class="form-control" id="contact-name" placeholder="e.g. Rahul Sharma" required minlength="2"/>
+          </div>
+
+          <div class="mb-3">
+            <label for="contact-email">Email Address</label>
+            <input type="email" class="form-control" id="contact-email" placeholder="e.g. rahul@email.com" required/>
+          </div>
+
+          <div class="mb-3">
+            <label for="contact-subject">Subject</label>
+            <!-- HTML5 select form element -->
+            <select class="form-select" id="contact-subject">
+              <option value="">Select a topic...</option>
+              <option value="feedback">General Feedback</option>
+              <option value="bug">Found an Error</option>
+              <option value="suggest">Suggest a Disease</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label for="contact-message">Message</label>
+            <!-- HTML5 textarea -->
+            <textarea class="form-control" id="contact-message" rows="4" placeholder="Your message here..." required minlength="10"></textarea>
+          </div>
+
+          <!-- HTML5 checkbox -->
+          <div class="mb-4 d-flex align-items-center gap-2">
+            <input type="checkbox" id="agree-check" style="width:16px;height:16px;accent-color:#0d7a5f;"/>
+            <label for="agree-check" style="margin:0;font-size:0.85rem;font-weight:400;">
+              I understand RogCheck is not a medical service.
+            </label>
+          </div>
+
+          <!-- HTML5 submit button -->
+          <button type="submit" class="btn-submit w-100">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="footer-brand">🩺 Rog<span>Check</span></div>
+        <p class="footer-desc">Smart symptom triage for Indian households.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>Pages</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="checker.html">Symptom Checker</a></li>
+          <li><a href="diseases.html">Diseases</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Emergency</h5>
+        <ul class="footer-links">
+          <li>Ambulance: <strong>108</strong></li>
+          <li>Emergency: <strong>112</strong></li>
+          <li>Health Helpline: <strong>104</strong></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider"/>
+    <div class="footer-bottom">
+      <p>© <span id="footer-year"></span> RogCheck. Not a medical device. Always consult a doctor.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

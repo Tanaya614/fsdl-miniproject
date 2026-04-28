@@ -1,0 +1,921 @@
+/* ============================================
+   RogCheck - CSS3 Stylesheet
+   Covers: Syntax, Inclusion, Color, Background,
+   Fonts, Tables, Lists, Selectors, Pseudo classes,
+   Pseudo elements
+   ============================================ */
+
+/* CSS3 Variables (Custom Properties) */
+:root {
+  --bg: #f8fffe;
+  --surface: #ffffff;
+  --card: #f0faf8;
+  --border: #d4ede9;
+  --primary: #0d7a5f;
+  --primary-dark: #085c47;
+  --primary-light: #e6f7f3;
+  --accent: #ff6b35;
+  --text: #1a2e2a;
+  --muted: #6b8a84;
+  --danger: #dc3545;
+  --warning: #f0a44a;
+  --success: #28a745;
+  --info: #17a2b8;
+  --font-main: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Lora', serif;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 4px 20px rgba(13,122,95,0.08);
+  --shadow-lg: 0 8px 40px rgba(13,122,95,0.15);
+}
+
+/* CSS3 Universal selector + box-sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* CSS3 Body - background, font, color */
+body {
+  background-color: var(--bg);
+  font-family: var(--font-main);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* CSS3 Pseudo-element: ::selection */
+::selection {
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+/* ============ NAVBAR ============ */
+#mainNav {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0.9rem 0;
+}
+
+.navbar-brand {
+  font-family: var(--font-main);
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--text) !important;
+  letter-spacing: -0.5px;
+}
+
+/* CSS3 Pseudo-class: :hover */
+.navbar-brand:hover {
+  color: var(--primary) !important;
+}
+
+.brand-icon {
+  margin-right: 4px;
+}
+
+.brand-accent {
+  color: var(--primary);
+}
+
+/* CSS3 Descendant selector */
+.navbar-nav .nav-link {
+  color: var(--muted) !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.9rem !important;
+  transition: color 0.2s;
+}
+
+/* CSS3 Pseudo-class: :hover on nav links */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--primary) !important;
+}
+
+.btn-check-now {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  font-size: 0.88rem !important;
+}
+
+.btn-check-now:hover {
+  background-color: var(--primary-dark) !important;
+  transform: translateY(-1px);
+}
+
+/* ============ BREADCRUMB ============ */
+/* CSS3 Custom styling for Bootstrap breadcrumb */
+.custom-breadcrumb {
+  background: transparent;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+/* CSS3 Pseudo-element: ::before for breadcrumb separator */
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  content: "›";
+  color: var(--muted);
+}
+
+/* ============ HERO ============ */
+.hero-section {
+  padding: 5rem 0 4rem;
+  background: linear-gradient(135deg, #f0faf8 0%, #ffffff 60%, #fff8f5 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* CSS3 Pseudo-element: ::after for decorative bg shape */
+.hero-section::after {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(13,122,95,0.06) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  border: 1px solid rgba(13,122,95,0.25);
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  margin-bottom: 1.2rem;
+  /* CSS3 Animation */
+  animation: fadeInDown 0.6s ease both;
+}
+
+.hero-title {
+  font-family: var(--font-main);
+  font-size: clamp(2.5rem, 5.5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin-bottom: 1.2rem;
+  animation: fadeInUp 0.7s ease 0.1s both;
+}
+
+/* CSS3 font-style for italic em */
+.hero-title em {
+  font-style: normal;
+  color: var(--primary);
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.hero-sub {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 500px;
+  line-height: 1.75;
+  margin-bottom: 2rem;
+  animation: fadeInUp 0.7s ease 0.2s both;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  animation: fadeInUp 0.7s ease 0.3s both;
+}
+
+.hero-cta {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  padding: 0.8rem 2rem !important;
+  transition: all 0.2s !important;
+}
+
+.hero-cta:hover {
+  background-color: var(--primary-dark) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(13,122,95,0.3) !important;
+}
+
+/* CSS3 List styling */
+.hero-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  animation: fadeInUp 0.7s ease 0.4s both;
+}
+
+/* CSS3 Pseudo-class: :nth-child */
+.hero-features li {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.hero-img {
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 20px 40px rgba(13,122,95,0.15));
+  animation: float 4s ease-in-out infinite;
+}
+
+/* CSS3 @keyframes animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ============ STATS ============ */
+.stats-section {
+  padding: 3rem 0;
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.stat-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* CSS3 Pseudo-class: :hover */
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.stat-num {
+  font-family: var(--font-main);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.stat-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ============ SECTIONS ============ */
+.how-section,
+.verdicts-section,
+.diseases-section,
+.media-section {
+  padding: 5rem 0;
+}
+
+.section-header {
+  margin-bottom: 1rem;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.section-title {
+  font-family: var(--font-main);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.15;
+}
+
+/* ============ STEP CARDS ============ */
+.step-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  height: 100%;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* CSS3 Pseudo-element: ::before accent line */
+.step-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.step-card:hover::before {
+  transform: scaleX(1);
+}
+
+.step-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-4px);
+}
+
+.step-num {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--border);
+  font-family: var(--font-main);
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.step-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.step-card p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ============ TABLE ============ */
+/* CSS3 Table styling */
+.custom-table {
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.custom-table thead {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+.custom-table thead th {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 1rem 1.2rem;
+  border: none;
+}
+
+.custom-table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.15s;
+}
+
+/* CSS3 Pseudo-class: :hover on table row */
+.custom-table tbody tr:hover {
+  background-color: var(--primary-light);
+}
+
+/* CSS3 Pseudo-class: :last-child */
+.custom-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.custom-table tbody td {
+  padding: 1rem 1.2rem;
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+/* CSS3 attribute selector */
+.badge-verdict {
+  display: inline-block;
+  padding: 0.35rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-home { background: #e8f5e9; color: #2e7d32; }
+.badge-monitor { background: #fff8e1; color: #f57f17; }
+.badge-doctor { background: #e3f2fd; color: #1565c0; }
+.badge-emergency { background: #fce4ec; color: #b71c1c; }
+
+/* ============ DISEASE CHIPS ============ */
+/* CSS3 display, transition, color */
+.disease-chip {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.disease-chip:hover {
+  background: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+/* ============ DISCLAIMER ============ */
+.disclaimer-section {
+  padding: 3rem 0;
+  background-color: #fffbf5;
+}
+
+.disclaimer-box {
+  border: 1px solid #ffd699;
+  background: #fff8e8;
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem;
+  border-left: 4px solid var(--warning);
+}
+
+/* CSS3 Pseudo-element: styling blockquote */
+.disclaimer-box blockquote {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #5a4000;
+  border: none;
+  padding: 0;
+  font-style: normal;
+}
+
+/* ============ MEDIA / VIDEO ============ */
+.media-section {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.video-placeholder figure {
+  margin: 0;
+}
+
+.video-mock {
+  background: linear-gradient(135deg, #1a2e2a 0%, #0d4a38 100%);
+  border-radius: var(--radius-lg);
+  aspect-ratio: 16/9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.video-mock:hover { opacity: 0.9; }
+
+.play-btn {
+  width: 64px;
+  height: 64px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #fff;
+  border: 2px solid rgba(255,255,255,0.3);
+  transition: background 0.2s;
+}
+
+.video-mock:hover .play-btn {
+  background: rgba(255,255,255,0.25);
+}
+
+.video-mock p {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+}
+
+/* CSS3 figcaption styling */
+figcaption {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.8rem;
+  font-style: italic;
+}
+
+/* ============ CTA SECTION ============ */
+.cta-section {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: #ffffff;
+}
+
+.cta-section h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.cta-section p {
+  font-size: 1.05rem;
+  opacity: 0.85;
+  margin-top: 0.5rem;
+}
+
+.cta-section .btn-primary {
+  background: #ffffff !important;
+  color: var(--primary) !important;
+  border: none !important;
+  font-weight: 700 !important;
+  border-radius: 10px !important;
+  transition: all 0.2s !important;
+}
+
+.cta-section .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2) !important;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+  background-color: var(--text);
+  color: rgba(255,255,255,0.75);
+  padding: 3.5rem 0 2rem;
+}
+
+.footer-brand {
+  font-family: var(--font-main);
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: #ffffff;
+  margin-bottom: 0.7rem;
+}
+
+.footer-brand span {
+  color: var(--primary);
+}
+
+.footer-desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+
+.site-footer h5 {
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+
+/* CSS3 List styling — footer links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+  font-size: 0.88rem;
+}
+
+/* CSS3 Pseudo-class: :hover on footer links */
+.footer-links a {
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+
+.footer-divider {
+  border-color: rgba(255,255,255,0.1);
+  margin: 2rem 0 1rem;
+}
+
+.footer-bottom p {
+  font-size: 0.82rem;
+  text-align: center;
+  opacity: 0.5;
+  margin: 0;
+}
+
+/* ============ CHECKER PAGE ============ */
+.checker-page {
+  padding: 3rem 0 5rem;
+}
+
+.checker-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+.checker-step {
+  display: none;
+}
+.checker-step.active {
+  display: block;
+  animation: fadeInUp 0.4s ease both;
+}
+
+.step-indicator {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.step-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border);
+  transition: all 0.3s;
+}
+
+.step-dot.active {
+  background: var(--primary);
+  width: 24px;
+  border-radius: 4px;
+}
+
+.symptom-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.7rem;
+  margin: 1.5rem 0;
+}
+
+.symptom-btn {
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-main);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  color: var(--text);
+  text-align: left;
+}
+
+/* CSS3 Pseudo-class: :hover */
+.symptom-btn:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+/* CSS3 attribute selector [class*=] equivalent — using class */
+.symptom-btn.selected {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.severity-options {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.severity-btn {
+  flex: 1;
+  min-width: 100px;
+  padding: 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  font-family: var(--font-main);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-size: 0.9rem;
+}
+
+.severity-btn:hover { border-color: var(--primary); background: var(--primary-light); }
+.severity-btn.selected { border-color: var(--primary); background: var(--primary-light); color: var(--primary); }
+
+/* ============ RESULT CARDS ============ */
+.result-card {
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.result-home { background: #e8f5e9; border: 2px solid #81c784; }
+.result-monitor { background: #fff8e1; border: 2px solid #ffb74d; }
+.result-doctor { background: #e3f2fd; border: 2px solid #64b5f6; }
+.result-emergency { background: #fce4ec; border: 2px solid #e57373; }
+
+.result-icon { font-size: 3rem; margin-bottom: 0.5rem; }
+.result-title { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.5px; }
+.result-subtitle { font-size: 0.95rem; margin-top: 0.3rem; opacity: 0.8; }
+
+/* ============ DISEASES PAGE ============ */
+.disease-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.8rem;
+  height: 100%;
+  transition: all 0.2s;
+}
+
+.disease-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: var(--primary);
+}
+
+.disease-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0.8rem 0 0.5rem;
+}
+
+/* CSS3 styling unordered list inside disease card */
+.disease-card ul {
+  padding-left: 1.2rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* CSS3 Pseudo-class: :first-child */
+.disease-card ul li:first-child {
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ============ ABOUT PAGE ============ */
+.about-lead {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--muted);
+  border-left: 4px solid var(--primary);
+  padding-left: 1.5rem;
+  margin: 2rem 0;
+}
+
+.principle-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  height: 100%;
+}
+
+.principle-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0.7rem 0 0.4rem;
+}
+
+.principle-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ============ FORMS ============ */
+/* CSS3 Form element styling */
+.form-control, .form-select {
+  border: 1.5px solid var(--border) !important;
+  border-radius: 8px !important;
+  font-family: var(--font-main) !important;
+  font-size: 0.9rem !important;
+  padding: 0.7rem 1rem !important;
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+  background-color: var(--card) !important;
+}
+
+/* CSS3 Pseudo-class: :focus */
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(13,122,95,0.12) !important;
+  outline: none !important;
+}
+
+/* CSS3 Pseudo-class: :valid, :invalid */
+.form-control:valid {
+  border-color: var(--success) !important;
+}
+
+.form-control:invalid:not(:placeholder-shown) {
+  border-color: var(--danger) !important;
+}
+
+label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+/* ============ BUTTONS ============ */
+/* CSS3 Button styling */
+.btn-primary {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark) !important;
+}
+
+.btn-next, .btn-submit {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: 10px;
+  font-family: var(--font-main);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-next:hover, .btn-submit:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.btn-back {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 0.85rem 1.5rem;
+  border-radius: 10px;
+  font-family: var(--font-main);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-back:hover {
+  border-color: var(--muted);
+  color: var(--text);
+}
+
+/* ============ RESPONSIVE ============ */
+/* CSS3 Media queries */
+@media (max-width: 768px) {
+  .hero-section { padding: 3rem 0 2.5rem; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; text-align: center; }
+  .checker-card { padding: 1.5rem; }
+  .symptom-grid { grid-template-columns: 1fr 1fr; }
+  .severity-options { flex-direction: column; }
+}
+
+@media (max-width: 576px) {
+  .symptom-grid { grid-template-columns: 1fr; }
+}
+
+/* CSS3 Print media query */
+@media print {
+  nav, .cta-section, .hero-actions { display: none; }
+  body { font-size: 12pt; }
+}
